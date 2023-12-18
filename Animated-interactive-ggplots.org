@@ -55,6 +55,7 @@ For even more related work see [[https://amstat.tandfonline.com/doi/abs/10.1080/
 The goal of this GSOC project is to implement new features for
 animint2 in order to
 
+- [[https://github.com/animint/animint2/pull/82][Replace phantomjs by chrome as headless browser]].
 - make it possible to do more kinds of interactive data visualization
   (see below for specific ideas), and
 - port the [[https://rcdata.nau.edu/genomic-ml/animint-gallery/][gallery from the NAU rcdata server]] (~50 data viz with links
@@ -68,7 +69,6 @@ documentation ([[https://animint.github.io/animint2/articles/animint2.html][vign
 - tests and bugfix for =geom_abline= which does not render correctly
   in some situations, for example Kernel space features plot on
   [[https://rcdata.nau.edu/genomic-ml/animint2-manual/Ch12-SVM.html][Ch12-SVM]] in Animint2 Manual.
-- [[https://github.com/animint/animint2/pull/82][Replace phantomjs by chrome as headless browser]].
 - Currently, display of selection state can be configured via
   alpha_off/color_off/fill_off params, but would be nice to generalize this
   to other params (size, etc), and [[https://github.com/animint/animint2/issues/110][emit helpful error messages]].
