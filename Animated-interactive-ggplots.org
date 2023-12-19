@@ -56,6 +56,7 @@ The goal of this GSOC project is to implement new features for
 animint2 in order to
 
 - [[https://github.com/animint/animint2/pull/82][Replace phantomjs by chrome as headless browser]].
+- [[https://github.com/animint/animint2/issues/115][layout ggplots in a HTML table]].
 - make it possible to do more kinds of interactive data visualization
   (see below for specific ideas), and
 - port the [[https://rcdata.nau.edu/genomic-ml/animint-gallery/][gallery from the NAU rcdata server]] (~50 data viz with links
