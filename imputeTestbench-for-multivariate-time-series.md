@@ -23,7 +23,7 @@ This project will introduce a new R package that can be a stepping stone in Auto
 
 ## Mentors
 
-EVALUATING MENTOR: **Aditya Gupta** is a researcher at the University of Adger, Norway, having sound experience in data science. Aditya has a Ph.D. in data-driven solutions for environmental issues. [adityagupta2590@gmail.com](adityagupta2590@gmail.com)
+EVALUATING MENTOR: **Aditya Gupta** is a Postdoc at the University of Adger, Norway, having sound experience in data science. Aditya has a Ph.D. in data-driven solutions for environmental issues such as Water Management.He currently works on AI for Sustainable Aquaculture. [adityagupta2590@gmail.com](adityagupta2590@gmail.com)
 
 **Neeraj Dhanraj Bokde**, Senior Researcher, Technology Innovation Institute, Abu Dhabi, and was associated as Assistant Professor at Center for Quantitative Genetics and Genomics, Aarhus University, Denmark. [neerajdhanraj@gmail.com](neerajdhanraj@gmail.com). 
 Neeraj has a Ph.D. in Data Science and contributed several R packages related to time series analysis, testbenches, and domain-specific ones. Neeraj has been a GSOC mentor since 2020. [https://www.neerajbokde.in/](https://www.neerajbokde.in/)
