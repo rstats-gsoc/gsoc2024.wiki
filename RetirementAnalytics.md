@@ -1,0 +1,68 @@
+## Background
+
+Retirement planning is a task that is highly quantitative in nature but is dominated by a small number of large commercial software packages, and is opaque to the open science analyst.  The code and tequniques for effective retirement portfolio planning should be open source.
+
+## Related work
+
+This project should make use of existing work in the R ecosystem such as [PortfolioAnalytics](https://github.com/braverock/PortfolioAnalytics/) and [PerformanceAnalytics](https://github.com/braverock/PerformanceAnalytics/), and the proposed RetirementAnalytics package should focus on new functionality.
+
+We can see how this book fits into the plan during the literature review: [Retirement Income Recipes in R](https://link.springer.com/book/10.1007/978-3-030-51434-1) with extras and code [here](https://moshemilevsky.com/wp-content/uploads/2021/05/RiRiR_Solution_Manual_21FEB2021.pdf)
+  
+## Details of your coding project
+
+Our goal is to create a new package for retirement planning analytics including analysis of things such as:
+
+- safe withdrawal rates
+- different strategies for withdrawal plans
+- different portfolio plans
+- Monte Carlo analysis with reasonable block samples and randomization
+
+
+There are a few main pieces which could be accomplished in a GSoC:
+- literature review (before coding starts, in collaboration with the mentors)
+- framework for the package:
+  - taking in deposits and withdrawals
+  - asset returns for Monte Carlo and hypothetical portfolios
+  - different account types 
+  - different tax assumptions/regimes
+- Monte Carlo simulation for asset returns and inflation and yields (not the same as returns, and very important to retirement planning)
+- portfolio construction
+- support for various withdrawal strategies
+
+What exactly do you want your contributor to code in the coding period?
+What functions? What do they do? Docs? Tests? Vignettes?
+
+## Expected impact
+
+The internet is full of good and bad advice about retirement planning, but there are no 
+
+## Mentors
+
+- EVALUATING MENTOR [Justin M. Shea, Executive Director Finance Honors track & Assistant Prof](https://www.linkedin.com/in/justinmshea/)
+author of `neverhpfilter`, `wooldridge`, and `phoenixdown` R packages. Contributor
+to `PerformanceAnalytics` and `FactorAnalytics` packages. justin.shea@gmail.com
+- [Brian Peterson](https://www.linkedin.com/in/briangpeterson/) has 
+developed some of the most popular R packages for quantitative finance, and has been a 
+GSOC administrator from 2008-2022.
+- [Bryan Rodriguez, Quantitative Analyst - Windy Financial](https://www.linkedin.com/in/bryan506/)
+- [Jasen Mackie, Data Science Team Lead - Questrade Financial Group](https://www.linkedin.com/in/jasenmackie/)
+- [Erol Biceroglu, Manager Investment Policy - RBC Global Asset Management](https://www.linkedin.com/in/erolbiceroglu/)
+
+## Tests
+
+Contributors, please do one or more of the following tests before
+contacting the mentors above.
+
+### Monte Carlo Test: 
+
+A key portion of this project will be constructing Monte Carlo simulations for asset returns as well as interest rates (on cash) and yields (on bonds or other fixed income assets, as well as dividends).  Demonstrate a multi-variable block bootstrap function with randomized block size and random noise parameters for the input time series.  Use xts time series and assume 'wide' data construction.
+
+### Portfolio Construction Test:
+
+Easy:
+
+Use [PortfolioAnalytics](https://github.com/braverock/PortfolioAnalytics/) to construct and evaluate a multi-asset portfolio using a minimum variance and Markowitz portfolio.  Demonstrate comparing the outcome of the two portfolios using PortfolioAnalytics functions.
+
+Hard:
+
+Propose additional model portfolio objectives and constraints tailored to a retirement portfolio.  What risk metrics are appropriate?  why?  what return metrics should be used?  why?  compare your proposed retirement objective portfolio to the easy portfolios above
