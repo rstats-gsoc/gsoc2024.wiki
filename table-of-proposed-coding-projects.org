@@ -14,6 +14,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[data.table]]                          | 175 or 350 | Need contributor | TD Hocking, A Chetia      | C                |
 | [[imputeTestbench for multivariate time series]]                          | 350 | Need contributor | A Gupta, ND Bokde      |                 |
 | [[arctosr: An interface to the Arctos Database for R]] |        350 | Student Proposed | ME Cobos, V Barve, JP Colella, M Koo |               |
+| [[RetirementAnalytics]] | 350  |   need contributor | B Peterson, J Shea   | maybe python/reticulate |
 
 Project ideas have a 'Status' column which describes the current
 status of mentor and contributor interest.  Project ideas where no contributor
