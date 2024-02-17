@@ -17,7 +17,6 @@ Our goal is to create a new package for retirement planning analytics including 
 - different portfolio plans
 - Monte Carlo analysis with reasonable block samples and randomization
 
-
 There are a few main pieces which could be accomplished in a GSoC:
 - literature review (before coding starts, in collaboration with the mentors)
 - framework for the package:
@@ -28,13 +27,51 @@ There are a few main pieces which could be accomplished in a GSoC:
 - Monte Carlo simulation for asset returns and inflation and yields (not the same as returns, and very important to retirement planning)
 - portfolio construction
 - support for various withdrawal strategies
+  - initial safe withdrawal rate (e.g. the 4% rule and its descendants)
+  - guardrails approach
+  - bucket plan
+  - income portfolios
 
-What exactly do you want your contributor to code in the coding period?
-What functions? What do they do? Docs? Tests? Vignettes?
+Our goal during this project will be to establish a new package framework, and populate it 
+with key analytical tools.
 
 ## Expected impact
 
 The internet is full of good and bad advice about retirement planning, but there are no 
+open frameworks for doing advanced retirement planning analysis.  A simple retirement 
+calculator with average rates of portfolio return is just a few lines of code in R or 
+python, but more advanced analysis is required to do research or advisory work on
+(potentially) real portfolios.
+
+This project will establish an open framework under an open source license, and hopefully 
+move the state of open science around retirement planning to new levels.  
+
+## General Schedule
+
+Here is a very high level schedule assuming a 12 week timeline.  Contributor proposals should 
+create a more detailed task-oriented schedule aligned with the target completion timeline 
+they want to aim for.
+
+Pre-Work:
+- reading literature and assembling bibliography
+- finding existing code snippets and more detailed planning with mentor team
+
+Week 1:
+- package framework builds
+- literature review in markdown as vignette
+
+Weeks 2-4:
+- data standards and examples
+- Monte Carlo framework
+  - asset returns
+  - inflation
+- initial portfolio models (minimum variance and Markowitz)
+- application of Monte Carlo returns to the portfolios
+
+Weeks 5-8:
+
+Weeks 9-12:
+
 
 ## Mentors
 
