@@ -71,6 +71,8 @@ Propose additional model portfolio objectives and constraints tailored to a reti
 
 Blanchett, David, Maciej Kowara, and Peng Chen. "Optimal withdrawal strategy for retirement income portfolios." Retirement Management Journal 2, no. 3 (2012): 7-20.
 
+Estrada, Javier. "Managing to target (II): Dynamic adjustments for retirement strategies." The Journal of Retirement 7, no. 4 (2020): 28-38.
+
 Klinger, William J. "Guardrails to prevent potential retirement portfolio failure." Journal of Financial Planning 29, no. 10 (2016): 46.
 
 Lee, Sunwoo Tessa, and Sherman D. Hanna. "Financial knowledge overconfidence and early withdrawals from retirement accounts." Financial Planning Review 3, no. 2 (2020): e1091.
