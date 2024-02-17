@@ -24,7 +24,10 @@ There are a few main pieces which could be accomplished in a GSoC:
   - asset returns for Monte Carlo and hypothetical portfolios
   - different account types 
   - different tax assumptions/regimes
-- Monte Carlo simulation for asset returns and inflation and yields (not the same as returns, and very important to retirement planning), as well as plan duration (mortality of plan participants)
+- Monte Carlo simulation for 
+  - asset returns and inflation
+  - yields (not the same as returns, and very important to retirement planning)
+  - plan duration (mortality of plan participants)
 - portfolio construction
   - portfolio optimization objectives and constraints
   - model portfolios (do better than 60/40)
