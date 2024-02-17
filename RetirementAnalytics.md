@@ -75,4 +75,4 @@ Klinger, William J. "Guardrails to prevent potential retirement portfolio failur
 
 Lee, Sunwoo Tessa, and Sherman D. Hanna. "Financial knowledge overconfidence and early withdrawals from retirement accounts." Financial Planning Review 3, no. 2 (2020): e1091.
 
-Milevsky, Moshe Arye. "Retirement income recipes. In R: From Ruin Probabilities To Intelligent Drawdown." Springer-Nature New York, 2020.
+Milevsky, Moshe Arye. "Retirement income recipes in R: From Ruin Probabilities To Intelligent Drawdown." Springer-Nature New York, 2020.
