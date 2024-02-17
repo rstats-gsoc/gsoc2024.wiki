@@ -73,4 +73,6 @@ Blanchett, David, Maciej Kowara, and Peng Chen. "Optimal withdrawal strategy for
 
 Klinger, William J. "Guardrails to prevent potential retirement portfolio failure." Journal of Financial Planning 29, no. 10 (2016): 46.
 
+Lee, Sunwoo Tessa, and Sherman D. Hanna. "Financial knowledge overconfidence and early withdrawals from retirement accounts." Financial Planning Review 3, no. 2 (2020): e1091.
+
 Milevsky, Moshe Arye. "Retirement income recipes. In R: From Ruin Probabilities To Intelligent Drawdown." Springer-Nature New York, 2020.
