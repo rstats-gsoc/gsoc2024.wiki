@@ -66,3 +66,11 @@ Use [PortfolioAnalytics](https://github.com/braverock/PortfolioAnalytics/) to co
 Hard:
 
 Propose additional model portfolio objectives and constraints tailored to a retirement portfolio.  What risk metrics are appropriate?  why?  what return metrics should be used?  why?  compare your proposed retirement objective portfolio to the easy portfolios above
+
+## References:
+
+Blanchett, David, Maciej Kowara, and Peng Chen. "Optimal withdrawal strategy for retirement income portfolios." Retirement Management Journal 2, no. 3 (2012): 7-20.
+
+Klinger, William J. "Guardrails to prevent potential retirement portfolio failure." Journal of Financial Planning 29, no. 10 (2016): 46.
+
+Milevsky, Moshe Arye. "Retirement income recipes. In R: From Ruin Probabilities To Intelligent Drawdown." Springer-Nature New York, 2020.
