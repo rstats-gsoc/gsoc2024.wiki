@@ -32,10 +32,10 @@ There are a few main pieces which could be accomplished in a GSoC:
   - bucket plan
   - income portfolios
 
+## Expected impact
+
 Our goal during this project will be to establish a new package framework, and populate it 
 with key analytical tools.
-
-## Expected impact
 
 The internet is full of good and bad advice about retirement planning, but there are no 
 open frameworks for doing advanced retirement planning analysis.  A simple retirement 
@@ -45,6 +45,13 @@ python, but more advanced analysis is required to do research or advisory work o
 
 This project will establish an open framework under an open source license, and hopefully 
 move the state of open science around retirement planning to new levels.  
+
+The project should generate markdown vignettes as functionality is created.  These
+should utilize open data sources (e.g. Yahoo, Federal Reserve) where possible.  
+After the initial framework is established, we should anticipate a vignette 
+(or a significant new section on an existing vignette) approximately every one to 
+two weeks.
+ 
 
 ## General Schedule
 
@@ -69,8 +76,18 @@ Weeks 2-4:
 - application of Monte Carlo returns to the portfolios
 
 Weeks 5-8:
+- standardized output of
+  - return/risk metrics
+  - withdrawals/portfolio value
+  - success/failure rates, end of plan values
+- withdrawal plan: initial safe withdrawal rate
+- withdrawal plan: guardrails modifications of safe withdrawal rate
+- comparison of standardized outputs across different withdrawal plans
 
 Weeks 9-12:
+- withdrawal plan: bucket plan
+- withdrawal plan: income portfolio
+- additional template portfolio optimization and rebalancing objectives
 
 
 ## Mentors
