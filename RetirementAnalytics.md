@@ -55,7 +55,8 @@ two weeks.
 
 ## General Schedule
 
-Here is a very high level schedule assuming a 12 week timeline.  Contributor proposals should 
+Here is a very high level schedule assuming a 12 week timeline (approximately 30 hours 
+per week assuming Google's 350 hr project guideline).  Contributor proposals should 
 create a more detailed task-oriented schedule aligned with the target completion timeline 
 they want to aim for.
 
