@@ -24,7 +24,7 @@ There are a few main pieces which could be accomplished in a GSoC:
   - asset returns for Monte Carlo and hypothetical portfolios
   - different account types 
   - different tax assumptions/regimes
-- Monte Carlo simulation for asset returns and inflation and yields (not the same as returns, and very important to retirement planning)
+- Monte Carlo simulation for asset returns and inflation and yields (not the same as returns, and very important to retirement planning), as well as plan duration (mortality of plan participants)
 - portfolio construction
   - portfolio optimization objectives and constraints
   - model portfolios (do better than 60/40)
@@ -75,6 +75,7 @@ Weeks 2-4:
 - Monte Carlo framework
   - asset returns
   - inflation
+  - plan duration (mortality rate)
 - initial portfolio models (minimum variance and Markowitz)
 - application of Monte Carlo returns to the portfolios
 
@@ -101,7 +102,7 @@ author of `neverhpfilter`, `wooldridge`, and `phoenixdown` R packages. Contribut
 to `PerformanceAnalytics` and `FactorAnalytics` packages. justin.shea@gmail.com
 - [Brian Peterson](https://www.linkedin.com/in/briangpeterson/) has 
 developed some of the most popular R packages for quantitative finance, and has been a 
-GSOC administrator from 2008-2022.
+GSOC administrator from 2008-present.
 - [Bryan Rodriguez, Quantitative Analyst - Windy Financial](https://www.linkedin.com/in/bryan506/)
 - [Jasen Mackie, Data Science Team Lead - Questrade Financial Group](https://www.linkedin.com/in/jasenmackie/)
 - [Erol Biceroglu, Manager Investment Policy - RBC Global Asset Management](https://www.linkedin.com/in/erolbiceroglu/)
