@@ -27,6 +27,7 @@ There are a few main pieces which could be accomplished in a GSoC:
 - Monte Carlo simulation for 
   - asset returns and inflation
   - yields (not the same as returns, and very important to retirement planning)
+  - CPI (might be comingled with yields, or might be somewhat independent)
   - plan duration (mortality of plan participants)
 - portfolio construction
   - portfolio optimization objectives and constraints
