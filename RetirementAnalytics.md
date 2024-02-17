@@ -26,6 +26,8 @@ There are a few main pieces which could be accomplished in a GSoC:
   - different tax assumptions/regimes
 - Monte Carlo simulation for asset returns and inflation and yields (not the same as returns, and very important to retirement planning)
 - portfolio construction
+  - portfolio optimization objectives and constraints
+  - model portfolios (do better than 60/40)
 - support for various withdrawal strategies
   - initial safe withdrawal rate (e.g. the 4% rule and its descendants)
   - guardrails approach
@@ -89,7 +91,8 @@ Weeks 9-12:
 - withdrawal plan: bucket plan
 - withdrawal plan: income portfolio
 - additional template portfolio optimization and rebalancing objectives
-
+- model portfolios
+- more vignettes and tests
 
 ## Mentors
 
