@@ -49,10 +49,10 @@ This project will establish an open framework under an open source license, and 
 move the state of open science around retirement planning to new levels.  
 
 The project should generate markdown vignettes as functionality is created.  These
-should utilize open data sources (e.g. Yahoo, Federal Reserve) where possible.  
-After the initial framework is established, we should anticipate a vignette 
-(or a significant new section on an existing vignette) approximately every one to 
-two weeks.
+should utilize open data sources (e.g. Federal Reserve, AQR, Dimson/Marsh/Staunton) 
+where possible. After the initial framework is established, we should anticipate a 
+vignette (or a significant new section on an existing vignette) approximately every 
+one to two weeks.
  
 
 ## General Schedule
