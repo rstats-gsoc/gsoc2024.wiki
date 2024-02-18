@@ -32,6 +32,7 @@ There are a few main pieces which could be accomplished in a GSoC:
   - yields (not the same as returns, and very important to retirement planning)
   - CPI (might be comingled with yields, or might be somewhat independent)
   - plan duration (mortality of plan participants)
+- estimating required portfolio size (using Monte Carlo assumptions)
 - portfolio construction
   - portfolio optimization objectives and constraints
   - model portfolios (do better than 60/40)
@@ -83,6 +84,7 @@ Weeks 2-4:
   - asset returns
   - inflation
   - plan duration (mortality rate)
+- retirement portfolio size estimator functions
 - initial portfolio models (minimum variance and Markowitz)
 - application of Monte Carlo returns to the portfolios
 
