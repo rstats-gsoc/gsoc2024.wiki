@@ -32,7 +32,10 @@ There are a few main pieces which could be accomplished in a GSoC:
   - yields (not the same as returns, and very important to retirement planning)
   - CPI (might be comingled with yields, or might be somewhat independent)
   - plan duration (mortality of plan participants)
-- estimating required portfolio size (using Monte Carlo assumptions)
+- required portfolio size:
+  - using Monte Carlo assumptions
+  - income/growth assuming size
+  - required size given target income and Monte Carlo probabilities
 - portfolio construction
   - portfolio optimization objectives and constraints
   - model portfolios (do better than 60/40)
