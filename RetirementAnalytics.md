@@ -16,20 +16,22 @@ like [vamc](https://cran.r-project.org/web/packages/vamc/).
 Our goal is to create a new package for retirement planning analytics including analysis of things such as:
 
 - safe withdrawal rates
-- different strategies for withdrawal plans
+- strategies for withdrawal plans
 - different portfolio plans
 - Monte Carlo analysis with reasonable block samples and randomization
+- tax optimization strategies
 
 There are a few main pieces which could be accomplished in a GSoC:
 - literature review (before coding starts, in collaboration with the mentors)
 - framework for the package:
   - taking in deposits and withdrawals
   - asset returns for Monte Carlo and hypothetical portfolios
-  - different account types 
+  - different account types for tax optimization purposes
   - different tax assumptions/regimes
 - Monte Carlo simulation for 
   - asset returns and inflation
   - yields (not the same as returns, and very important to retirement planning)
+  - Inclusion of Real Estate holdings
   - CPI (might be comingled with yields, or might be somewhat independent)
   - plan duration (mortality of plan participants)
 - required portfolio size:
@@ -45,6 +47,8 @@ There are a few main pieces which could be accomplished in a GSoC:
   - guardrails approach
   - bucket plan
   - income portfolios
+  - Social Security election timing
+
 
 ## Expected impact
 
