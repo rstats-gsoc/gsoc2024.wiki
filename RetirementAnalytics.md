@@ -38,7 +38,8 @@ There are a few main pieces which could be accomplished in a GSoC:
   - required size given target income and Monte Carlo probabilities
 - portfolio construction
   - portfolio optimization objectives and constraints
-  - model portfolios (do better than 60/40)
+  - model multi-asset class benchmark portfolios ('better' than 60/40 domestic stock/bond)
+  - model portfolios at the security level
 - support for various withdrawal strategies
   - initial safe withdrawal rate (e.g. the 4% rule and its descendants)
   - guardrails approach
@@ -88,7 +89,7 @@ Weeks 2-4:
   - inflation
   - plan duration (mortality rate)
 - retirement portfolio size estimator functions
-- initial portfolio models (minimum variance and Markowitz)
+- initial portfolio models (minimum variance and Markowitz, Black-Litterman)
 - application of Monte Carlo returns to the portfolios
 
 Weeks 5-8:
@@ -167,7 +168,7 @@ Greenleaf Book Group, 2017
 
 ## Mentors
 
-- EVALUATING MENTOR [Justin M. Shea, Executive Director Finance Honors track & Assistant Prof](https://www.linkedin.com/in/justinmshea/)
+- EVALUATING MENTOR [Justin M. Shea, Assistant Prof](https://www.linkedin.com/in/justinmshea/)
 author of `neverhpfilter`, `wooldridge`, and `phoenixdown` R packages. Contributor
 to `PerformanceAnalytics` and `FactorAnalytics` packages. justin.shea@gmail.com
 - [Brian Peterson](https://www.linkedin.com/in/briangpeterson/) has 
