@@ -98,22 +98,32 @@ Weeks 5-8:
 
 Weeks 9-12:
 - withdrawal plan: bucket plan
-- withdrawal plan: income portfolio
+- withdrawal plan: income portfolio (e.g. bonds, dividends)
 - additional template portfolio optimization and rebalancing objectives
 - model portfolios
 - more vignettes and tests
 
-## Mentors
+## Future Work
 
-- EVALUATING MENTOR [Justin M. Shea, Executive Director Finance Honors track & Assistant Prof](https://www.linkedin.com/in/justinmshea/)
-author of `neverhpfilter`, `wooldridge`, and `phoenixdown` R packages. Contributor
-to `PerformanceAnalytics` and `FactorAnalytics` packages. justin.shea@gmail.com
-- [Brian Peterson](https://www.linkedin.com/in/briangpeterson/) has 
-developed some of the most popular R packages for quantitative finance, and has been a 
-GSOC administrator from 2008-present.
-- [Bryan Rodriguez, Quantitative Analyst - Windy Financial](https://www.linkedin.com/in/bryan506/)
-- [Jasen Mackie, Data Science Team Lead - Questrade Financial Group](https://www.linkedin.com/in/jasenmackie/)
-- [Erol Biceroglu, Manager Investment Policy - RBC Global Asset Management](https://www.linkedin.com/in/erolbiceroglu/)
+We would like to believe (despite historical evidence) that a superstar contributor will 
+make short work of the proposed scope above, and that we will be able to move on to 
+other advanced functionality.  It is far more likely that these topics will be areas 
+for future work, perhaps even future GSoC's.
+
+Some ideas for advanced topics in this field:
+
+**Analysis of Account Withdrawal Tax Strategy:**
+- what assets should be in which accounts for tax reasons?
+- in what order and proportions are taxes minimized during withdrawals?
+- how do tax loss harvesting, depreciation, and other strategies fit in?
+
+**Alternative Assets:**
+- what are the tax and income implications of different alternative asset classes?
+- Real Estate/REITS (related but different)
+- Annuities (Fixed, Fixed Index, Variable, etc.)
+- Alternative Yield Products (lending, financincing)
+- Alternative Asset Funds (Hedge Funds)
+- Global Income Strategies 
 
 ## Tests
 
@@ -148,3 +158,15 @@ Milevsky, Moshe Arye. "Retirement income recipes in R: From Ruin Probabilities T
 
 Smith, Jason L. The Bucket Plan®: Protecting and Growing Your Assets for a Worry-Free Retirement 
 Greenleaf Book Group, 2017
+
+## Mentors
+
+- EVALUATING MENTOR [Justin M. Shea, Executive Director Finance Honors track & Assistant Prof](https://www.linkedin.com/in/justinmshea/)
+author of `neverhpfilter`, `wooldridge`, and `phoenixdown` R packages. Contributor
+to `PerformanceAnalytics` and `FactorAnalytics` packages. justin.shea@gmail.com
+- [Brian Peterson](https://www.linkedin.com/in/briangpeterson/) has 
+developed some of the most popular R packages for quantitative finance, and has been a 
+GSOC administrator from 2008-present.
+- [Bryan Rodriguez, Quantitative Analyst - Windy Financial](https://www.linkedin.com/in/bryan506/)
+- [Jasen Mackie, Data Science Team Lead - Questrade Financial Group](https://www.linkedin.com/in/jasenmackie/)
+- [Erol Biceroglu, Manager Investment Policy - RBC Global Asset Management](https://www.linkedin.com/in/erolbiceroglu/)
