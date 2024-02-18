@@ -93,6 +93,7 @@ Weeks 5-8:
   - success/failure rates, end of plan values
 - withdrawal plan: initial safe withdrawal rate
 - withdrawal plan: guardrails modifications of safe withdrawal rate
+- withdrawal plan: actuarially modified withdrawal rates (RMD, Blanchet, et.al.)
 - comparison of standardized outputs across different withdrawal plans
 
 Weeks 9-12:
