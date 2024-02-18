@@ -1,6 +1,6 @@
 ## Background
 
-Retirement planning is a task that is highly quantitative in nature but is dominated by a small number of large commercial software packages, and is opaque to the open science analyst.  The code and tequniques for effective retirement portfolio planning should be open source.
+Retirement planning is a task that is highly quantitative in nature but is dominated by a small number of large commercial software packages, and is opaque to the open science analyst.  The code and techniques for effective retirement portfolio planning should be open source.
 
 ## Related work
 
