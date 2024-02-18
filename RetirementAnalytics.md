@@ -108,6 +108,25 @@ Weeks 9-12:
 - model portfolios
 - more vignettes and tests
 
+## Tests
+
+Contributors, please do one or more of the following tests before
+contacting the mentors above.
+
+### Monte Carlo Test: 
+
+A key portion of this project will be constructing Monte Carlo simulations for asset returns as well as interest rates (on cash) and yields (on bonds or other fixed income assets, as well as dividends).  Demonstrate a multi-variable block bootstrap function with randomized block size and random noise parameters for the input time series.  Use xts time series and assume 'wide' data construction.
+
+### Portfolio Construction Test:
+
+Easy:
+
+Use [PortfolioAnalytics](https://github.com/braverock/PortfolioAnalytics/) to construct and evaluate a multi-asset portfolio using a minimum variance and Markowitz portfolio.  Demonstrate comparing the outcome of the two portfolios using PortfolioAnalytics functions.
+
+Hard:
+
+Propose additional model portfolio objectives and constraints tailored to a retirement portfolio.  What risk metrics are appropriate?  why?  what return metrics should be used?  why?  compare your proposed retirement objective portfolio to the easy portfolios above
+
 ## Future Work
 
 We would like to believe (despite historical evidence) that a superstar contributor will 
@@ -130,24 +149,6 @@ Some ideas for advanced topics in this field:
 - Alternative Asset Funds (Hedge Funds)
 - Global Income Strategies 
 
-## Tests
-
-Contributors, please do one or more of the following tests before
-contacting the mentors above.
-
-### Monte Carlo Test: 
-
-A key portion of this project will be constructing Monte Carlo simulations for asset returns as well as interest rates (on cash) and yields (on bonds or other fixed income assets, as well as dividends).  Demonstrate a multi-variable block bootstrap function with randomized block size and random noise parameters for the input time series.  Use xts time series and assume 'wide' data construction.
-
-### Portfolio Construction Test:
-
-Easy:
-
-Use [PortfolioAnalytics](https://github.com/braverock/PortfolioAnalytics/) to construct and evaluate a multi-asset portfolio using a minimum variance and Markowitz portfolio.  Demonstrate comparing the outcome of the two portfolios using PortfolioAnalytics functions.
-
-Hard:
-
-Propose additional model portfolio objectives and constraints tailored to a retirement portfolio.  What risk metrics are appropriate?  why?  what return metrics should be used?  why?  compare your proposed retirement objective portfolio to the easy portfolios above
 
 ## References:
 
