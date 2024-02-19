@@ -141,8 +141,14 @@ for future work, perhaps even future GSoC's.
 
 Some ideas for advanced topics in this field:
 
-**Analysis of Account Withdrawal Tax Strategy:**
-- what assets should be in which accounts for tax reasons?
+**Tax Strategy:**
+- provide framework for modeling:
+  - tax brackets 
+  - capital gains taxes
+  - dividend taxation
+  - asset depreciation
+  - taxable/tax deferred/non-taxable accounts 
+- what assets should be in which accounts for tax reasons? (also known as "asset location" supplement to traditional asset allocation)
 - in what order and proportions are taxes minimized during withdrawals?
 - how do tax loss harvesting, depreciation, and other strategies fit in?
 
@@ -150,7 +156,7 @@ Some ideas for advanced topics in this field:
 - what are the tax and income implications of different alternative asset classes?
 - Real Estate/REITS (related but different)
 - Annuities (Fixed, Fixed Index, Variable, etc.)
-- Alternative Yield Products (lending, financincing)
+- Alternative Yield Products (lending, financing)
 - Alternative Asset Funds (Hedge Funds)
 - Global Income Strategies 
 
