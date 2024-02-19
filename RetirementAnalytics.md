@@ -31,8 +31,7 @@ There are a few main pieces which could be accomplished in a GSoC:
 - Monte Carlo simulation for 
   - asset returns and inflation
   - yields (not the same as returns, and very important to retirement planning)
-  - Inclusion of Real Estate holdings
-  - CPI (might be comingled with yields, or might be somewhat independent)
+  - CPI (might be commingled with yields, or might be somewhat independent)
   - plan duration (mortality of plan participants)
 - required portfolio size:
   - using Monte Carlo assumptions
@@ -42,6 +41,7 @@ There are a few main pieces which could be accomplished in a GSoC:
   - portfolio optimization objectives and constraints
   - model multi-asset class benchmark portfolios ('better' than 60/40 domestic stock/bond)
   - model portfolios at the security level
+  - inclusion of other income sources in plan (pensions, real estate, dividends)
 - support for various withdrawal strategies
   - initial safe withdrawal rate (e.g. the 4% rule and its descendants)
   - guardrails approach
