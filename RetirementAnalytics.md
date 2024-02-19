@@ -11,7 +11,7 @@ We can see how this book fits into the plan during the literature review: [Retir
 If we have additional time, we could model annuity assets in the retirement portfolio using calculations from a package 
 like [vamc](https://cran.r-project.org/web/packages/vamc/).
 
-## Details of your coding project
+## Objectives/ Project Details
 
 Our goal is to create a new package for retirement planning analytics including analysis of things such as:
 
