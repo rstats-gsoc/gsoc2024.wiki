@@ -69,3 +69,4 @@ Write out the necessary equations underlying the mixture distribution to be incl
 Contributors, please post a link to your test results here.
 - EXAMPLE CONTRIBUTOR 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST
   RESULTS.
+- Omar Ghanem, https://github.com/omarghanem1210, https://github.com/omarghanem1210/dirichlet_process_tests
