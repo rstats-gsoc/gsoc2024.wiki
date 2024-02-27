@@ -39,3 +39,5 @@ this page, then contact the following mentors:
 Potential contributor test results (to edit)
 - Contributor Name, link to issue, link to PR
 
+1. Atrayee Samanta, [[https://github.com/Rdatatable/data.table/pull/5967][link to the issue]], [[https://github.com/Rdatatable/data.table/pull/5967][link to PR]]
+
