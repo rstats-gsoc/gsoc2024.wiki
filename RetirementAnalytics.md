@@ -6,7 +6,7 @@ Retirement planning is a task that is highly quantitative in nature but is domin
 
 This project should make use of existing work in the R ecosystem such as [PortfolioAnalytics](https://github.com/braverock/PortfolioAnalytics/) and [PerformanceAnalytics](https://github.com/braverock/PerformanceAnalytics/), and the proposed RetirementAnalytics package should focus on new functionality.
 
-We can see how this book fits into the plan during the literature review: [Retirement Income Recipes in R](https://link.springer.com/book/10.1007/978-3-030-51434-1) with extras and code [here](https://moshemilevsky.com/wp-content/uploads/2021/05/RiRiR_Solution_Manual_21FEB2021.pdf)
+We can see how this book fits into the plan during the literature review: [Retirement Income Recipes in R](https://link.springer.com/book/10.1007/978-3-030-51434-1) with extras and code [here](https://moshemilevsky.com/wp-content/uploads/2021/05/RiRiR_Solution_Manual_21FEB2021.pdf).  From a non-complete reading, it appears to contain small code functions that will have some useful calculations, but is not structured as a package format or a coherent set of functions, more a support snippet collection for the book.
 
 If we have additional time, we could model annuity assets in the retirement portfolio using calculations from a package 
 like [vamc](https://cran.r-project.org/web/packages/vamc/).
@@ -56,8 +56,8 @@ ref: https://github.com/braverock/RetirementAnalytics/blob/main/sandbox/dot_diag
 
 ## Expected impact
 
-Our goal during this project will be to establish a new package framework, and populate it 
-with key analytical tools.
+Our goal during this project will be to establish a [new package framework](https://github.com/braverock/RetirementAnalytics/), 
+and populate it with key analytical tools.
 
 The internet is full of good and bad advice about retirement planning, but there are no 
 open frameworks for doing advanced retirement planning analysis.  A simple retirement 
