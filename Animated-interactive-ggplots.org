@@ -105,7 +105,8 @@ tutorials, e.g. [[https://developer.mozilla.org/en-US/Learn/Getting_started_with
 ** Mentors
 
 Please get in touch with EVALUATING MENTOR [[https://github.com/tdhock][Toby Dylan Hocking]]
-<toby.hocking@r-project.org> and [[https://github.com/faizan-khan-iit][Faizan Khan]] <faizan.khan.iitbhu@gmail.com>
+<toby.hocking@r-project.org> and 
+[[https://github.com/Faye-yufan][Yufan Fei]] <yufanfei8@gmail.com>
 after completing at least one of the tests below.
 
 ** Tests
