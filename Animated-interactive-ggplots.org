@@ -154,5 +154,5 @@ be selected.
 ** Solutions of tests
 
 Contributors, please post a link to your test results here.
-- Nhi N. Truong, [[Github Profile][https://github.com/nhintruong]], [[Solution][https://github.com/nhintruong/GSoC-2024-R]]
+- Nhi N. Truong, [[https://github.com/nhintruong][Github Profile]], [[https://github.com/nhintruong/GSoC-2024-R][Solution]]
 
