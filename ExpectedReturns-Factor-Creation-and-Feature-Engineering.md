@@ -90,7 +90,6 @@ developed some of the most popular R packages for quantitative finance, and has 
 GSOC administrator from 2008-2022.
 - [Bryan Rodriguez, Quantitative Analyst - FalconX](https://www.linkedin.com/in/bryan506/)
 - [Erol Biceroglu, Manager Investment Policy - RBC Global Asset Management](https://www.linkedin.com/in/erolbiceroglu/)
-- Cyril De Lavergne, 
 
 
 # Student-developer
