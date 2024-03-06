@@ -3,15 +3,16 @@
 In glyph maps, the data points are represented by glyphs, 
 typically lines in Euclidean coordinates, to visualise spatial and temporal 
 pattern simultaneously on the map. It is used to display climate data collected
-from weather stations and analysts can observe similarity and difference of 
-temperature fluctuation across different locations in a single map.
+from weather stations from which analysts can observe the similarities and differences of 
+temperature fluctuation across different locations in a single map. Glyphs can also be 
+used to code multivariate measurements made over space and time.
 
 ## Related work
 
 The glyph map is currently implemented as a ggproto in the [`cubble` package](https://github.com/huizezhang-sherry/cubble) for line glyphs. There are 
 other glyphs, such as ribbon bands, that can be useful to inspect on the map.
 This proposal will implements a new set of glyphs available to the users for 
-visualising spatio-temporal pattern on the maps.
+visualising spatio-temporal patterns on the maps.
 
 ## Details of your coding project
 
@@ -29,7 +30,7 @@ and environmental science.
 
 - EVALUATING MENTOR: Sherry Zhang <huize.zhang@austin.utexas.edu> is the author
   and maintainer of the cubble package.
-- Dianne cook <dicook@monash.edu> is an expert in visualisation and an author 
+- Dianne Cook <dicook@monash.edu> is an expert in visualisation and an author 
   of the cubble package. Di has co-mentored more than 10 successful GSoC projects.
 
 ## Tests
