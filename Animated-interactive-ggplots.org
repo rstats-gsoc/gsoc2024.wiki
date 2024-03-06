@@ -115,7 +115,8 @@ Do one or several --- doing more hard tests makes you more likely to
 be selected.
 - Easy: do one of the exercises listed in one of the chapters of the
   animint2 Manual, and upload your visualization to the web using
-  animint2pages. Include a link to your rendered data viz along with
+  [[https://rcdata.nau.edu/genomic-ml/animint2-manual/Ch05-sharing.html#pages][animint2pages]].
+  Include a link to your rendered data viz along with
   your R source code. Even better: use animint2 to visualize some data
   from your domain of expertise. Show an example of an error that you
   see when animint2 is loaded/attached at the same time as standard
