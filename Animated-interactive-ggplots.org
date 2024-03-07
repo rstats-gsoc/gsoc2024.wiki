@@ -157,4 +157,4 @@ be selected.
 
 Contributors, please post a link to your test results here.
 - Nhi N. Truong, [[https://github.com/nhintruong][Github Profile]], [[https://github.com/nhintruong/GSoC-2024-R][Solution]]
-
+- Tushar Banik, [https://tushar98644.github.io/Animint2_Tests][Solution]], [[https://github.com/Tushar98644/Animint2_Tests][Github Profile]]
