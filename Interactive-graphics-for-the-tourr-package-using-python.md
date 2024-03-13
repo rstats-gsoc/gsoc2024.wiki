@@ -20,38 +20,72 @@ the desired level of interactivity.
 On the other hand python graphics (in particular via matplotlib) offers better
 interactive graphics options, but there is no full implementation of tour
 functionalities available.
-
 This project will integrate the best of these two worlds, using the already
 implemented functionality in the tourr package and connecting it to python
 for an interactive interface that in particular also allows the manual
 control of the projection.
+The new interface should be accessible both to R and python users and
+thus allow the python community to profit from the tourr implementation.
 
 ## Related work
 
 An attempt at an interactive interface using shiny and plotly was
-made in the archived package galahr, this was showing pre-recorded
-tour paths in a plotly display, but was found to be too slow at re-drawing
+made in the archived package [galahr](https://github.com/uschiLaa/galahr),
+this was showing pre-recorded tour paths in a plotly display,
+but was found to be too slow at re-drawing
 the display for each interpolation step.
+In addition, the curser tracking was not precise enough for manual
+manipulation of the projection shown. 
 
-Other interfaces use tools like ... detourr, liminal
+A better performance is achieved using htmlwidgets as implemented
+in the [detourr](https://casperhart.github.io/detourr/) package and
+in the [langevitour](https://journal.r-project.org/articles/RJ-2023-046/).
+In the detourr implementation a tour is precomputed in R, and the
+projected points for the full animation, limiting interactions to the
+display. In langevitour a subset of tour algorithms has been re-implemented
+in Javascript.
 
-Manual controls with the Mathematica package and with the python prototype
-
-None of these have active communication between the tourr package
-to generate new targets and interpolated paths on the fly, and to
-be able to receive updates from the graphical interface to change
-how the tour runs (e.g. from manually selected view launch local tour,
-or brush points in the display as input to a guided tour) 
+Efforts to include manual controls have been made independently of the
+R implementation in tourr, using interactive graphics in
+[Mathematica](https://github.com/uschiLaa/mmtour) and
+[python](https://github.com/psychedelickoala/High-Dimensional-Data-Visualisation),
+and we would want to integrate these capabilities with what is available in tourr.
 
 ## Details of your coding project
 
-What exactly do you want your contributor to code in the 10 week coding period?
-What functions? What do they do? Docs? Tests? Vignettes?
+The aim of the project is to write an integrated package that dynamically switches
+between R (in particular the tourr package) and python (in particular
+for interactive graphics). The project is based on the prototype for the manual tour
+in python, and can draw on experience from previous work on graphical interfaces.
+It is defined in three milestones:
+
+1. Using reticulate and rpy2 we establish an interface between the tourr package and
+the python graphics such that python can ask tourr for the next projection to be drawn
+at each step, such that we can also run a grand and guided tour in the same interface.
+2. Extending on this interface we next want to provide input from the interactive
+graphical interface back to tourr. This will enable us to use manually found projections
+as an input in tourr, for example to launch a local tour in the neighborhood of the selected
+view, or to use it as the starting plane to further optimize in a guided tour.
+3. The final step will introduce brushing in the graphical interface, such that the selection
+can be used as input in tourr, in particular for the optimization in a guided tour (e.g.
+optimize an index where the selected subset differs most from the remaining distribution).
+
+The result of the project should be a new package that is accessible for both R and python
+users, with through documentation of the functionalities. Since such a close integration
+of the two languages is not common, this aspect may also be documented in a journal article.
+
 
 ## Expected impact
 
-Mentors, please explain how this project will produce a useful package
-for the R community.
+The new package will bring some of the interactivity known from
+legacy systems such as GGobi to the R community.
+This is indeed perceived as a large weakness of the currently available
+functionality in tourr.
+In addition making the tourr implementation available to the python
+community is also expected to have a significant impact.
+Furthermore, the project serves as a test case for close integration between
+R and python.
+
 
 ## Mentors
 
