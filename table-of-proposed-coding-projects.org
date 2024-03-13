@@ -18,6 +18,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[ExpectedReturns-Factor-Creation-and-Feature-Engineering]] | 350  |   need contributor | B Peterson, J Shea   | maybe SAS/STATA knowledge to port |
 | [[FactorFactory:-Financial-Factor-Replication]] | 350  |   Need contributor | C de Lavergne, B Peterson, J Shea   | STATA |
 | [[glyph-map-for-visualizing-spatio‐temporal-data]] | 350  |   Need contributor | Sherry Zhang and Di Cook| NA |
+| [[Interactive-graphics-for-the-tourr-package-using-python]] | 350  |   Need contributor | Ursula Laa and Di Cook | python |
 
 Project ideas have a 'Status' column which describes the current
 status of mentor and contributor interest.  Project ideas where no contributor
