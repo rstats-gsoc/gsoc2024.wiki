@@ -111,15 +111,13 @@ you ask, the easier it will be for you to choose between the contributors
 that apply for your project!  Please modify the suggestions below to
 make them specific for your project.
 
-- Easy: something that any useR should be able to do, e.g. download
-  some existing package listed in the Related Work, and run it on some
-  example data.
-- Medium: something a bit more complicated. You can encourage contributors
-  to write a script or some functions that show their R coding
-  abilities.
-- Hard: Can the contributor write a package with Rd files, tests, and
-  vignettes? If your package interfaces with non-R code, can the
-  contributor write in that other language?
+- Easy: install the tourr package, look up the `animate` function and
+run the examples. Find out how you can run a guided tour and show an example.
+- Medium: make an interactive scatterplot in python using matplotlib. The interactivity
+could for example be a brush: with interactive selection we can highlight points.
+- Hard: using a dataset in R pass the data points to python and show them in your
+interactive display. For example you can extract a projection from tourr, project
+the flea data onto 2D and then show that projection in the matplotlib graph.
 
 ## Solutions of tests
 
