@@ -19,6 +19,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[FactorFactory:-Financial-Factor-Replication]] | 350  |   Need contributor | C de Lavergne, B Peterson, J Shea   | STATA |
 | [[glyph-map-for-visualizing-spatio‐temporal-data]] | 350  |   Need contributor | Sherry Zhang and Di Cook| NA |
 | [[Interactive-graphics-for-the-tourr-package-using-python]] | 350  |   Need contributor | Ursula Laa and Di Cook | python |
+| [[Converting-Sweave-to-Rmarkdown-using-texor-package]] | 350 | Need contributor | Heather Turner, Abhishek Ulayil and Di Cook | Lua |
 
 Project ideas have a 'Status' column which describes the current
 status of mentor and contributor interest.  Project ideas where no contributor
