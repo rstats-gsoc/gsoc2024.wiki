@@ -30,6 +30,7 @@ This project holds the potential to greatly assist numerous R packages that curr
 
 - EVALUATING MENTOR: Heather Turner <heather.turner@r-project.org> is a past editor of the R Journal, who contributed to its infrastructure during her time on the editorial board. She is author of several CRAN packages, notably the statistical modelling packages gnm, BradleyTerry2 and PlackettLuce. She has successfully mentored GSoC projects in 2021,2022 and 2023.
 - Abhishek Ulayil <abhishek.ulayil.m@gmail.com> has been an active Google Summer of Code (GSoC) contributor for the past two years, during which he has successfully published R packages such as texor and rebib. These packages serve as valuable tools, offering functionality for the conversion of LaTeX articles to Rmarkdown.
+- Dianne Cook <dicook@monash.edu> is a past editor of the R Journal. Di has co-mentored more than 10 successful GSoC projects.
 
 
 ## Tests
