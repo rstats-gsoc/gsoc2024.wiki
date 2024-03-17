@@ -43,3 +43,8 @@ extensions. Create a example that is applicable to be used as a glyph on a map.
 - **Hard**: make a small change to `geom_glyph` in the cubble package and create a pull request
 
 ## Solutions of tests
+
+| Contributor Name |         GitHub Profile                              |                         Test Results                    |
+|------------------|-----------------------------------------------------|---------------------------------------------------------|
+| |
+|Himanshu Kumar Singh|https://github.com/xendai66|https://github.com/xendai66/Glyph-Maps-Solutions/tree/main|
