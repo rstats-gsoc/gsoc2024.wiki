@@ -122,5 +122,5 @@ the flea data onto 2D and then show that projection in the matplotlib graph.
 ## Solutions of tests
 
 Contributors, please post a link to your test results here.
-- EXAMPLE CONTRIBUTOR 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST
-  RESULTS.
+- Sumit Gupta, [LINK TO GITHUB PROFILE](https://github.com/Sumit112192), [LINK TO TEST
+  RESULTS](https://drive.google.com/file/d/1lbAUfmUbJYaVJHgpfv0X9tp7KRmZcKzR/view?usp=drive_link).
