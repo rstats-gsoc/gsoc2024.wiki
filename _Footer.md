@@ -1,0 +1,1 @@
+2. Pratik Kumar, [pr2tik1](https://github.com/pr2tik1), [Easy](https://github.com/pr2tik1/r-devel-test/blob/main/Easy.png), [Medium](https://github.com/pr2tik1/r-devel-test/blob/main/Medium.png).
