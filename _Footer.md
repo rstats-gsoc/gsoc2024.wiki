@@ -1,1 +1,0 @@
-Quynh Nguyen, [Github](https://github.com/qngyn), [Application](https://rpubs.com/qngyn/1163655)
