@@ -77,4 +77,4 @@ functions from the XML package.
 
 Contributors, please post a link to your test results here.
 
- - Tushar Banik, [Github Profile](https://github.com/Tushar98644), [Easy Test Solution](https://github.com/Tushar98644/R-xml2/blob/main/easy-test.R)
+ - Tushar Banik, [Github Profile](https://github.com/Tushar98644), [Easy Test Solution](https://github.com/Tushar98644/R-xml2/blob/main/easy-test.R) , [Medium Test solution] (https://github.com/Tushar98644/R-xml2/blob/main/medium-test.R)
