@@ -125,4 +125,5 @@ example.
 ## Solutions of tests
 
 Students, please post a link to your test results here.
-https://github.com/luca-miniati/ExpectedReturns/blob/main/test-results.md
+
+- https://github.com/luca-miniati/ExpectedReturns/blob/main/test-results.md
