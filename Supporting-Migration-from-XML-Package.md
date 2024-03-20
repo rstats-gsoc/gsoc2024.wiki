@@ -78,3 +78,5 @@ functions from the XML package.
 Contributors, please post a link to your test results here.
 - EXAMPLE CONTRIBUTOR 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST
   RESULTS.
+
+- Tushar Banik, [[https://github.com/Tushar98644/R-xml2/blob/main/easy-test.R][Easy Test Solution]], [[https://github.com/Tushar98644/Animint2_Tests][Github Profile]]
