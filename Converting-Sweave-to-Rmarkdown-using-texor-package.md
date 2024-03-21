@@ -57,3 +57,7 @@ References: [Sweave usage](https://bookdown.org/kochiuyu/Technical-Analysis-with
 Contributors, please post a link to your test results here.
 - EXAMPLE CONTRIBUTOR 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST
   RESULTS.
+| Contributor Name |         GitHub Profile                              |                         Test Results                    |
+|------------------|-----------------------------------------------------|---------------------------------------------------------|
+| |
+|Yinxiang Huang|https://github.com/fzyxh|[Easy/Medium/Hard test results](https://github.com/fzyxh/GSoC-2024-Sweave2Rmarkdown-using-texor-tests-result/tree/master)|
