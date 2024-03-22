@@ -20,8 +20,8 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[glyph-map-for-visualizing-spatio‐temporal-data]] | 350  |   Need contributor | Sherry Zhang and Di Cook| NA |
 | [[Interactive-graphics-for-the-tourr-package-using-python]] | 350  |   Have contributor | Ursula Laa and Di Cook | python |
 | [[Converting-Sweave-to-Rmarkdown-using-texor-package]] | 350 | Need contributor | Heather Turner, Abhishek Ulayil and Di Cook | Lua |
-| [[Enhancing-the-R-Dev-Container]] | 90, 175 or 350 | Need mentor, need contributor | Heather Turner, Iain Emsley | bash |
-| [[Supporting Migration from XML Package]] | 90, 175 or 350 | Need mentor, need contributor | Heather Turner, TBD | |
+| [[Enhancing-the-R-Dev-Container]] | 90, 175 or 350 | Need contributor | Heather Turner, Iain Emsley | bash |
+| [[Supporting Migration from XML Package]] | 90, 175 or 350 | Need contributor | Heather Turner, gwynn gebeyehu | |
 
 Project ideas have a 'Status' column which describes the current
 status of mentor and contributor interest.  Project ideas where no contributor
