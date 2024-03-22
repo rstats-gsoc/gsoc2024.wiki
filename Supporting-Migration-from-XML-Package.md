@@ -31,7 +31,7 @@ The number of packages depending on XML will be reduced, reducing the maintenanc
 ## Mentors
 
  - EVALUATING MENTOR: Heather Turner <heather.turner@r-project.org> chairs the R Contribution Working Group and is an author of several CRAN packages, notably the statistical modelling packages gnm, BradleyTerry2 and PlackettLuce. She was a GSoC co-mentor in 2021-2023.
- - Iain Emsley (further details TBA).
+ - gwynn gebeyehu (further details TBA).
 
 ## Tests
 
