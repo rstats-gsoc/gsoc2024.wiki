@@ -191,3 +191,9 @@ GSOC administrator from 2008-present.
 - [Bryan Rodriguez, Quantitative Analyst - Windy Financial](https://www.linkedin.com/in/bryan506/)
 - [Jasen Mackie, Data Science Team Lead - Questrade Financial Group](https://www.linkedin.com/in/jasenmackie/)
 - [Erol Biceroglu, Manager Investment Policy - RBC Global Asset Management](https://www.linkedin.com/in/erolbiceroglu/)
+
+## Solutions of tests
+
+Contributors, please post a link to your test results here.
+
+ - Reng Chiz Der, [Github Profile](https://github.com/rengchizder), [Tests](https://github.com/rengchizder/GSOC2024_RetirementAnalyticsTests)
