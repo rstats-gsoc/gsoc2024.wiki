@@ -31,7 +31,7 @@ The number of packages depending on XML will be reduced, reducing the maintenanc
 ## Mentors
 
  - EVALUATING MENTOR: Heather Turner <heather.turner@r-project.org> chairs the R Contribution Working Group and is an author of several CRAN packages, notably the statistical modelling packages gnm, BradleyTerry2 and PlackettLuce. She was a GSoC co-mentor in 2021-2023.
- - gwynn gebeyehu <nzgwynn@gmail.com> has a PhD in statistics from the University of Auckland (the birthplace of R). She completed a post-doc at Harvard Business School and is involved in the R Contribution Working Group and is actively involved in other parts of the R community.
+ - gwynn gebeyehu <nzgwynn@gmail.com> has a PhD in statistics from the University of Auckland (the birthplace of R). She completed a post-doc at Harvard Business School, and is involved in the R Contribution Working Group and other parts of the R community.
 
 ## Tests
 
