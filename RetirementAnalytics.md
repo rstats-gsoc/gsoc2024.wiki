@@ -197,3 +197,4 @@ GSOC administrator from 2008-present.
 Contributors, please post a link to your test results here.
 
  - Reng Chiz Der, [Github Profile](https://github.com/rengchizder), [Tests](https://github.com/rengchizder/GSOC2024_RetirementAnalyticsTests)
+ - Simone Mugnai, [Profile] (https://github.com/SimoneMugnai), [Test Results] (https://github.com/SimoneMugnai/GSOC2024_Retirement_Analytics_Test)
