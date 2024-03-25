@@ -127,4 +127,4 @@ example.
 Students, please post a link to your test results here.
 
 - https://github.com/luca-miniati/ExpectedReturns/blob/main/test-results.md
-- YEYUXI YI, https://github.com/YYINUS/GSoC
+- YEYUXI YI, https://github.com/YYINUS/GSoC/blob/main/GSoC.md
