@@ -28,7 +28,7 @@ The initial version of the R Dev Container has proved useful in helping novice c
 ## Mentors
 
  - EVALUATING MENTOR: Heather Turner <heather.turner@r-project.org> chairs the R Contribution Working Group and is an author of several CRAN packages, notably the statistical modelling packages gnm, BradleyTerry2 and PlackettLuce. She was a GSoC co-mentor in 2021-2023.
- - Iain Emsley (further details TBA).
+ - Iain Emsley <iain.emsley@warwick.ac.uk> is a Research Software Engineer who works with containers, infrastructure and uses R in teaching. This is his first time as a GSoC co-mentor.
 
 ## Tests
 
