@@ -57,32 +57,24 @@ of the tests below.
 
 - EVALUATING MENTOR: Susan Vanderplas <svanderplas2@unl.edu> is a seasoned R-project GSOC mentor and former R-project GSOC participant who has written several niche R packages and contributed to more well-known R packages including `animint`, `ggpcp`, `youdrawitR`, `x3ptools`, and `bulletxtrctr`. 
 
+- Mine Çetinkaya-Rundel <mc301@duke.edu> works with Posit, PBC asa Developer Educator with the Tidyverse and Quarto teams.
+
 - Heike Hofmann <hofmann@iastate.edu> is an R-project GSOC mentor for projects including `ggpcp` and `youdrawitR`. 
 
 
 ## Tests
--- UNDER CONSTRUCTION --
 
-Contributors, please do one or more of the following tests before
-contacting the mentors above.
+- Easy: 
+    - Create a quarto book that will be compiled to HTML.
 
-MENTORS: write several tests that potential contributors can do to
-demonstrate their capabilities for this particular project.  Ask some
-hard questions that will give you insight about how the contributors write
-code to solve problems. You'll see that the harder the questions that
-you ask, the easier it will be for you to choose between the contributors
-that apply for your project!  Please modify the suggestions below to
-make them specific for your project.
+- Medium: 
+    - Sign up for a Text-to-speech API and demonstrate use of the API to convert a paragraph of text to mp3 with R code. This does not have to be a pay-for-use API like OpenAI's TTS option - there are free options available that sound more mechanical but will demonstrate the skill ([VoiceRSS](https://www.voicerss.org/api/), [Large Text-to-Speech](https://rapidapi.com/k_1/api/large-text-to-speech/details)) required to complete this task. 
+    - Create a function (with tests and documentation) that takes a quarto file path as input and outputs audio files to a folder. Use this code with pre- and post- render scripts to systematically generate audio files for a quarto book or webpage.
 
-- Easy: something that any useR should be able to do, e.g. download
-  some existing package listed in the Related Work, and run it on some
-  example data.
-- Medium: something a bit more complicated. You can encourage contributors
-  to write a script or some functions that show their R coding
-  abilities.
-- Hard: Can the contributor write a package with Rd files, tests, and
-  vignettes? If your package interfaces with non-R code, can the
-  contributor write in that other language?
+- Hard: 
+    - Write a lua filter which will modify rendered HTML to add an mp3 filename corresponding to a paragraph of text.
+    - Incorporate a JavaScript library into a quarto book which will play linked audio files inside the rendered HTML book/website (using an extension or linking in the JS file directly). 
+
 
 ## Solutions of tests
 
