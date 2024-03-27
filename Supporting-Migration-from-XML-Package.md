@@ -78,3 +78,5 @@ functions from the XML package.
 Contributors, please post a link to your test results here.
 
  - Tushar Banik, [Github Profile](https://github.com/Tushar98644), [Analysis](https://tushar98644.github.io/R-xml2/), [Easy Test solution](https://github.com/Tushar98644/R-xml2/blob/main/tests/easy-test.R), [Medium Test solution](https://github.com/Tushar98644/R-xml2/blob/main/tests/medium-test.R), [Hard Test solution](https://github.com/Tushar98644/R-xml2/blob/main/tests/hard-test.R)
+
+- Caroline Guerra: easy solution: https://github.com/Caroline-Guerra/GSoC-2024/blob/main/Easy%20Solution.pdf, hard solution: https://github.com/Caroline-Guerra/GSoC-2024/blob/main/Hard%20Solution.pdf
