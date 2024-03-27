@@ -38,7 +38,7 @@ The number of packages depending on XML will be reduced, reducing the maintenanc
 Contributors, please do one or more of the following tests before
 contacting the mentors above.
 
-- Easy: Using the example data set in Section 41.1.3 of [Computing with Data](https://www.gastonsanchez.com/intro2cwd/parsing.html#r-package-xml2), 
+- Easy: Using the example data set in [Section 41.1.3 of Computing with Data](https://www.gastonsanchez.com/intro2cwd/parsing.html#navigation-of-xml-html-tree), 
 write an R script using functions from the xml2 package to extract the name of 
 the director of the movie "Y tu mama tambien".
 - Medium: Replicate as much as you can of the analysis in Section 41.1.3 using 
