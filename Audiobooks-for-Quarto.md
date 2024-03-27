@@ -2,34 +2,32 @@
 
 AI narration solutions are sophisticated enough to be viable for audiobook creation. This project would create a quarto extension which would do the following:
 
-- interface with text-to-speech APIs to generate audio files from quarto files (this will require breaking the text up into chunks that are small enough to fit within API limits)
-- link the audio files into the compiled HTML page using a quarto/pandoc filter
-- generate an audiobook playlist format suitable for download
+- Interface with text-to-speech APIs to generate audio files from Quarto markdown files (this will require breaking the text up into chunks that are small enough to fit within API limits).
+- Link the audio files into the compiled HTML page using a Quarto/Pandoc filter.
+- Generate an audiobook playlist in a format suitable for download.
 
 ## Related work
 
-The R [openai](https://cran.r-project.org/web/packages/openai/index.html) package provides a way to interface with the OpenAI TTS endpoint, but does not facilitate quarto integration. 
+The R [openai](https://cran.r-project.org/web/packages/openai/index.html) package provides a way to interface with the OpenAI TTS endpoint, but does not facilitate Quarto integration. 
 
-We are not aware of any comprehensive solutions for automatically generating an audiobook using pandoc. This functionality is fairly new, and most audiobook generation services exist behind steep paywalls and assume static text, rather than the dynamic and frequently updated content of many quarto books. 
+We are not aware of any comprehensive solutions for automatically generating an audiobook using Pandoc. This functionality is fairly new, and most audiobook generation services exist behind steep paywalls and assume static text, rather than the dynamic and frequently updated content of many books authored with Quarto and hosted on the web. 
 
 ## Details of your coding project
 
 During the coding period, a contributor will:
 
-- develop a quarto extension with the following functionality:
-    - Using quarto markdown files, generate mp3 files using a TTS API
-    - modify the quarto markdown files or pandoc generated HTML files in order to link the mp3 files into the page    
-(this functionality doesn't need to be implemented from scratch if something like [gitbook audio](https://classic.yarnpkg.com/en/package/gitbook-plugin-mp3-player) will work)
-    - provide markup modifications to indicate the presence of built-in accessible content
-
-- document the quarto extension with a README, vignette, and usage examples
-- provide tests and error handling which will identify where in the pipeline the process fails, if it does so, to facilitate debugging of this admittedly somewhat complex pipeline.  
-
-- (stretch goal) leverage quarto's cache system or git to identify when chunks need to be re-generated in order to be more efficient with API calls/resources
+- Develop a Quarto extension with the following functionality:
+    - Based on the content of Quarto markdown files (.qmd), generate mp3 files using a TTS API.
+    - Modify the Quarto markdown files or Pandoc-generated HTML files in order to link the mp3 files into the page.    
+(Note: This functionality doesn't need to be implemented from scratch if something like [gitbook audio](https://classic.yarnpkg.com/en/package/gitbook-plugin-mp3-player) will work.)
+    - Provide markup modifications to indicate the presence of built-in accessible content.
+- Document the Quarto extension with a README, vignette, and usage examples.
+- Provide tests and error handling which will identify where in the pipeline the process fails, if it does so, to facilitate debugging of this admittedly somewhat complex pipeline.  
+- (Stretch goal) Leverage Quarto's cache system or git to identify when chunks need to be re-generated in order to be more efficient with API calls/resources.
 
 ## Expected impact
 
-This project will make quarto-generated products more accessible not only for vision impaired individuals but for people who prefer to ingest content via audio. It will also provide features that will set quarto apart from other ebook-generation platforms. 
+This project will make Quarto-generated products more accessible not only for vision impaired individuals but also for people who prefer to ingest content via audio. It will also provide features that will set Quarto apart from other ebook-generation platforms. 
 
 ## Mentors
 
@@ -65,15 +63,15 @@ of the tests below.
 ## Tests
 
 - Easy: 
-    - Create a quarto book that will be compiled to HTML.
+    - Create a Quarto book that will be compiled to HTML.
 
 - Medium: 
     - Sign up for a Text-to-speech API and demonstrate use of the API to convert a paragraph of text to mp3 with R code. This does not have to be a pay-for-use API like OpenAI's TTS option - there are free options available that sound more mechanical but will demonstrate the skill ([VoiceRSS](https://www.voicerss.org/api/), [Large Text-to-Speech](https://rapidapi.com/k_1/api/large-text-to-speech/details)) required to complete this task. 
-    - Create a function (with tests and documentation) that takes a quarto file path as input and outputs audio files to a folder. Use this code with pre- and post- render scripts to systematically generate audio files for a quarto book or webpage.
+    - Create a function (with tests and documentation) that takes a Quarto markdown file path as input and outputs audio files to a folder. Use this code with pre- and post- render scripts to systematically generate audio files for a Quarto book or webpage.
 
 - Hard: 
     - Write a lua filter which will modify rendered HTML to add an mp3 filename corresponding to a paragraph of text.
-    - Incorporate a JavaScript library into a quarto book which will play linked audio files inside the rendered HTML book/website (using an extension or linking in the JS file directly). 
+    - Incorporate a JavaScript library into a Quarto book which will play linked audio files inside the rendered HTML book/website (using an extension or linking in the JS file directly). 
 
 
 ## Solutions of tests
