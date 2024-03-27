@@ -55,7 +55,7 @@ of the tests below.
 
 - EVALUATING MENTOR: Susan Vanderplas <svanderplas2@unl.edu> is a seasoned R-project GSOC mentor and former R-project GSOC participant who has written several niche R packages and contributed to more well-known R packages including `animint`, `ggpcp`, `youdrawitR`, `x3ptools`, and `bulletxtrctr`. 
 
-- Mine Çetinkaya-Rundel <mc301@duke.edu> works with Posit, PBC asa Developer Educator with the Tidyverse and Quarto teams.
+- Mine Çetinkaya-Rundel <mc301@duke.edu> works with Posit, PBC as a Developer Educator with the Tidyverse and Quarto teams.
 
 - Heike Hofmann <hofmann@iastate.edu> is an R-project GSOC mentor for projects including `ggpcp` and `youdrawitR`. 
 
