@@ -79,3 +79,5 @@ of the tests below.
 Contributors, please post a link to your test results here.
 - EXAMPLE CONTRIBUTOR 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST
   RESULTS.
+
+- Lydia Gibson | [GitHub Profile](https://github.com/lgibson7/audiobooks-for-quarto) | [Quarto Book](https://lgibson7.quarto.pub/audiobooks-for-quarto/) | [GitHub Repo](https://github.com/lgibson7/audiobooks-for-quarto)
