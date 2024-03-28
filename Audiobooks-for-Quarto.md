@@ -80,5 +80,5 @@ Contributors, please post a link to your test results here.
 - EXAMPLE CONTRIBUTOR 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST
   RESULTS.
 
-- Lydia Gibson | [GitHub Profile](https://github.com/lgibson7/audiobooks-for-quarto) | [Quarto Book](https://lgibson7.quarto.pub/audiobooks-for-quarto/) | [GitHub Repo](https://github.com/lgibson7/audiobooks-for-quarto)
+- Lydia Gibson | [GitHub Profile](https://github.com/lgibson7/) | [Quarto Book](https://lgibson7.quarto.pub/audiobooks-for-quarto/) | [GitHub Repo](https://github.com/lgibson7/audiobooks-for-quarto)
 - Quynh Nguyen | [GitHub Profile](https://github.com/qngyn) | [Quarto Book](http://qngyn.me/gsoc_quarto/) | [GitHub Repo](https://github.com/qngyn/gsoc_quarto)
