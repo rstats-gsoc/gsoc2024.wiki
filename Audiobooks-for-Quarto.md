@@ -81,4 +81,4 @@ Contributors, please post a link to your test results here.
   RESULTS.
 
 - Lydia Gibson | [GitHub Profile](https://github.com/lgibson7/audiobooks-for-quarto) | [Quarto Book](https://lgibson7.quarto.pub/audiobooks-for-quarto/) | [GitHub Repo](https://github.com/lgibson7/audiobooks-for-quarto)
-- Quynh Nguyen | [GitHub Profile](https://github.com/qngyn) | [GitHub Repo](https://github.com/qngyn/gsoc_quarto)
+- Quynh Nguyen | [GitHub Profile](https://github.com/qngyn) | [Quarto Book](http://qngyn.me/gsoc_quarto/) | [GitHub Repo](https://github.com/qngyn/gsoc_quarto)
