@@ -88,7 +88,7 @@ to `PerformanceAnalytics` and `FactorAnalytics` packages. justin.shea@gmail.com
 - [Brian Peterson](https://www.linkedin.com/in/briangpeterson/) has 
 developed some of the most popular R packages for quantitative finance, and has been a 
 GSOC administrator from 2008-2022.
-- [Bryan Rodriguez, Quantitative Analyst - FalconX](https://www.linkedin.com/in/bryan506/)
+- [Bryan Rodriguez, Quantitative Analyst - WF](https://www.linkedin.com/in/bryan506/)
 - [Erol Biceroglu, Manager Investment Policy - RBC Global Asset Management](https://www.linkedin.com/in/erolbiceroglu/)
 
 
