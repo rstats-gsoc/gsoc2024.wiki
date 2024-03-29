@@ -23,6 +23,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[Enhancing-the-R-Dev-Container]] | 90, 175 or 350 | Need contributor | Heather Turner, Iain Emsley | bash |
 | [[Supporting Migration from XML Package]] | 90, 175 or 350 | Need contributor | Heather Turner, gwynn gebeyehu | |
 | [[Audiobooks for quarto]]          | 350 | Need contributor | Susan VanderPlas and Heike Hofmann | HTML/Quarto |
+| [[Periodic Time Changepoint Detection: Computational Speedups & Packaging]] | 175 or 350 | Need contributor | Rebecca Killick, Owen Li | C/C++ |
 
 Project ideas have a 'Status' column which describes the current
 status of mentor and contributor interest.  Project ideas where no contributor
