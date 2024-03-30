@@ -1,1 +1,1 @@
-Harsh Jain | [Github Profile](https://github.com/hbsjain) | [Tests repository](https://github.com/hbsjain/arctos-contributor-test)
+ 
