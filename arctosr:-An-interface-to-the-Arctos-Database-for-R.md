@@ -67,5 +67,4 @@ EXAMPLE: CONTRIBUTOR NAME, LINK TO GITHUB PROFILE, LINK TO GITHUB REPOSITORY WIT
 | Contributor Name |         GitHub Profile                              |                         Test Results                    |
 |------------------|-----------------------------------------------------|---------------------------------------------------------|
 | Harsh Jain       | [Github Profile](https://github.com/hbsjain)        | [Test results](https://github.com/hbsjain/arctos-contributor-test)
-|------------------|-----------------------------------------------------|---------------------------------------------------------|
-|  
+| Harlan Williams  | https://github.com/hrhwilliams | https://github.com/hrhwilliams/gsoc2024-arctosr-tests/tree/main
