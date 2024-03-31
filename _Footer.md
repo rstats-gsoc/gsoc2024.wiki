@@ -1,1 +1,0 @@
-* Larissa Onyeakagbu, [Solution](https://github.com/thecoderblue7/ggplot2-animit2-project1/wiki),[Medium](https://github.com/thecoderblue7/ggplot2-animit2-project2-medium-/wiki), [GitHub Profile](https://github.com/thecoderblue7)
