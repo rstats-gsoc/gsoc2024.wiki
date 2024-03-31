@@ -1,1 +1,1 @@
- https://github.com/thecoderblue7/ggplot2-animit2-project1/wiki
+* Larissa Onyeakagbu, [Solution](https://github.com/thecoderblue7/ggplot2-animit2-project1/wiki), [GitHub Profile](https://github.com/thecoderblue7)
