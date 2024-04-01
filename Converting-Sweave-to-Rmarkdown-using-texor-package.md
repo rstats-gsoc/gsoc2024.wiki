@@ -62,3 +62,5 @@ Contributors, please post a link to your test results here.
 |------------------|-----------------------------------------------------|---------------------------------------------------------|
 | |
 |Yinxiang Huang|https://github.com/fzyxh|[Easy/Medium/Hard test results](https://github.com/fzyxh/GSoC-2024-Sweave2Rmarkdown-using-texor-tests-result/tree/master)|
+| |
+|Madawa Samarathunga|https://github.com/MadawaSamarathunga|[Test Results](https://github.com/MadawaSamarathunga/GSoC-2024-Test-Results//tree/master)|
