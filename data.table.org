@@ -43,5 +43,5 @@ Potential contributor test results (to edit)
 
 1. Atrayee Samanta, [[https://github.com/Rdatatable/data.table/pull/5967][link to the issue]], [[https://github.com/Rdatatable/data.table/pull/5967][link to PR]]
 2. Nitish Jha [[https://github.com/Rdatatable/data.table/issues/5217][link to the issue]], [[https://github.com/Rdatatable/data.table/pull/5976][link to PR]]
-2. Josh Wu [[https://github.com/Rdatatable/data.table/issues/5096][link to the issue]], [[https://github.com/Rdatatable/data.table/pull/5995][link to the PR]]
+2. Josh Wu [[https://github.com/Rdatatable/data.table/issues/5096][link to the issue]], [[https://github.com/Rdatatable/data.table/pull/6048][link to the PR]]
 
